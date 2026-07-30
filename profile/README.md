@@ -4,7 +4,7 @@
 
 **One platform. Every payment. Fully reconciled.**
 
-[Website](https://vantagepay.com/) · Financial Services · Founded 2018 · 11–50 employees
+[Website](https://vantagepay.com/) · Financial Services
 
 </div>
 
